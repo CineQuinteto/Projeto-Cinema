@@ -122,7 +122,7 @@ O projeto é desenvolvido por uma equipe de cinco integrantes, com responsabilid
 
 ### Contribuições de cada área
 
-**⚙️ Back-end — Luis Gustavo / Henrick**
+**⚙️ Back-end — Luis Gustavo**
 
 Responsável pelo desenvolvimento da parte lógica do sistema e pela implementação dos recursos que dão suporte ao funcionamento da aplicação.
 
