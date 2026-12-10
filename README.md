@@ -63,7 +63,7 @@ Novas funcionalidades poderão ser adicionadas conforme a evolução do projeto.
 | Banco de dados           | MySQL                   |
 | IDEs e ferramentas       | IntelliJ IDEA e VS Code |
 | Controle de versão       | Git                     |
-
+| URL do site              | Netlify                 |
 
 
 > Esta estrutura é ilustrativa e deverá ser substituída pela organização definitiva do repositório.
@@ -115,8 +115,8 @@ O projeto é desenvolvido por uma equipe de cinco integrantes, com responsabilid
 
 | Integrante                      | Responsabilidade |
 | ------------------------------- | ---------------- |
-| Luis Gustavo / Henrick          | Back-end         |
-| Luis Gustavo / Lucas dos Santos | Front-end        |
+| Luis Gustavo                    | Back-end         |
+| Henrick / Lucas dos Santos      | Front-end        |
 | Leandro Barbosa                 | DevOps           |
 | Erick Conceição                 | Banco de Dados   |
 
