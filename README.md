@@ -126,7 +126,7 @@ O projeto é desenvolvido por uma equipe de cinco integrantes, com responsabilid
 
 Responsável pelo desenvolvimento da parte lógica do sistema e pela implementação dos recursos que dão suporte ao funcionamento da aplicação.
 
-**🎨 Front-end — Luis Gustavo / Lucas dos Santos**
+**🎨 Front-end — Henrick / Lucas dos Santos**
 
 Responsável pela construção da interface visual e pela apresentação dos elementos com os quais os usuários interagem.
 
